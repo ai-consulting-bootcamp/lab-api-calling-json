@@ -28,6 +28,17 @@ You're continuing your work on the automated product listing generator. Now, you
 
 ---
 
+## Core path
+
+1. Define the product model.
+2. Validate one valid JSON object.
+3. Reject one invalid object.
+4. Send validated data to the API.
+5. Handle one request error.
+6. Process a small batch.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must write, run, test, and explain your own code.
+
 ## Introduction
 
 Welcome to the API Calling with JSON lab! This lab extends your product listing generator by adding robust data validation using Pydantic. You'll learn how to ensure data quality before processing, which is crucial for production systems.
@@ -82,13 +93,21 @@ Pydantic will help you create validation rules and automatically check all incom
 3. Understand how Pydantic works
 
 **Required packages:**
+<details>
+<summary>Show code for this step (bash)</summary>
+
 ```bash
 pip install pydantic
 ```
 
+</details>
+
 As usual, here is a code template to get you started:
 
 **Code template:**
+<details>
+<summary>Show code for this step (python)</summary>
+
 ```python
 """
 API with JSON Validation using Pydantic - Complete Solution
@@ -140,6 +159,8 @@ except Exception as e:
 print("\n✓ Pydantic basics working!")
 
 ```
+
+</details>
 
 Tip: if you are not using the Field helper from Pydantic, this code will need to be adapted.
 
@@ -294,47 +315,10 @@ Tip: If you are really stuck, ask ChatGPT to help you understand the business lo
 
 ## Submission Guidelines
 
-### What to Submit
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
 
-**Required deliverables:**
-- [ ] Your complete `api_json_validation.py` file with:
-  - Pydantic models
-  - Validation functions
-  - Integration with ChatGPT API
-  - Client request handler
-- [ ] Example JSON files (valid and invalid examples)
-- [ ] Screenshots or output showing:
-  - Successful validation
-  - Validation errors
-  - Complete workflow execution
-- [ ] A brief report (1 page) including:
-  - How Pydantic validation works
-  - Benefits of validation
-  - Challenges you faced
-  - Improvements you made
-
-**Bonus (if completed):**
-- [ ] Pydantic models for new dataset
-- [ ] Validation results and statistics
-- [ ] Brief analysis report
-
-### How to Submit
-
-**Upload your work:**
-1. **For code files:** Upload your Python scripts
-2. **For JSON files:** Upload example request files
-3. **For screenshots:** Upload PNG or JPG images
-4. **For reports:** Upload PDF or text files
-
-**Important notes:**
-- Include comments explaining your validation logic
-- Show examples of both valid and invalid data
-- Document your Pydantic models
-- Explain your validation rules
-
-**Due date:** Check with your instructor for the specific due date.
-
----
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
 
 ## Troubleshooting
 
@@ -438,3 +422,38 @@ These skills are crucial for building reliable, production-ready applications th
 ---
 
 *Excellent work on building a robust validation system! You've learned essential skills for ensuring data quality in production applications.*
+
+## Progressive tips and templates
+
+Use this section after you try the core path. Keep API keys in environment variables.
+
+### Tip 1: Validate before the API call
+
+The API function should receive a validated model, not an untrusted dictionary.
+
+### Tip 2: Test one failure per rule
+
+Create one invalid input for a missing field, a wrong type, and an invalid value.
+
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.

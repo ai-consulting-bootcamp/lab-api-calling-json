@@ -1,7 +1,5 @@
 # API Calling with JSON
 
-**Track:** Module 1 — Generative AI & APIs · **When:** Week 2, Day 1 · **Status:** Optional / Extra
-
 This repository contains everything you need for this lab.
 
 ## Files
