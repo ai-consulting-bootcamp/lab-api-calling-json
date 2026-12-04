@@ -1,0 +1,86 @@
+{
+  "total": 5,
+  "ok": 3,
+  "failed": 2,
+  "successes": [
+    {
+      "id": 1,
+      "listing": {
+        "title": "Puma Men Black Running Shoes",
+        "description": "Experience unparalleled comfort and style with the Puma Men Black Running Shoes. Designed for the active man, these sleek black trainers provide the perfect blend of performance and aesthetics. Whether you're hitting the track or running errands, these shoes will keep you moving in confidence.",
+        "features": [
+          "Lightweight design for optimal performance",
+          "Durable rubber outsole for enhanced grip",
+          "Breathable mesh upper for superior ventilation"
+        ],
+        "seo_keywords": [
+          "Puma running shoes",
+          "black sports shoes",
+          "men's footwear",
+          "comfortable trainers",
+          "durable running shoes"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "listing": {
+        "title": "Titan Women Silver Watch",
+        "description": "Elevate your style with the Titan Women Silver Watch, a perfect blend of elegance and functionality. This exquisite timepiece features a sleek silver design, making it an ideal accessory for any occasion, whether it's a formal event or a casual outing. With its water resistance of up to 50 meters, you can wear it with confidence, knowing it's built to withstand the elements.",
+        "features": [
+          "Elegant silver design suited for various occasions",
+          "Water resistant up to 50 meters for added durability",
+          "Quality craftsmanship for long-lasting wear"
+        ],
+        "seo_keywords": [
+          "Titan silver watch",
+          "women's accessory",
+          "water resistant watch",
+          "elegant timepiece",
+          "fashion wristwatch"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "listing": {
+        "title": "Levi's Men Blue Jeans - Classic Style & Comfort",
+        "description": "Step out in style with the Levi's Men Blue Jeans, combining timeless design with exceptional comfort. Crafted from high-quality denim, these jeans are perfect for any occasion\u2014whether you're dressing up for a night out or keeping it casual during the day. Their rich blue hue ensures versatility, allowing you to easily pair them with your favorite shirts and shoes.",
+        "features": [
+          "Classic fit for all-day comfort",
+          "Durable denim material for long-lasting wear",
+          "Versatile blue color suitable for any outfit"
+        ],
+        "seo_keywords": [
+          "Levi's jeans",
+          "men's blue jeans",
+          "classic denim",
+          "stylish men's apparel",
+          "durable jeans"
+        ]
+      }
+    }
+  ],
+  "failures": [
+    {
+      "id": 3,
+      "stage": "validation",
+      "errors": [
+        {
+          "field": "price",
+          "error": "Input should be greater than 0"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "stage": "validation",
+      "errors": [
+        {
+          "field": "category",
+          "error": "Input should be 'Apparel', 'Accessories', 'Footwear' or 'Personal Care'"
+        }
+      ]
+    }
+  ]
+}
