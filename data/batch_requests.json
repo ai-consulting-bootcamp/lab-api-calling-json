@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Peter England Men Party Blue Jeans",
+    "price": 49.5,
+    "category": "Jeans",
+    "image_path": "product_images/product_00002.jpg",
+    "colour": "Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "Titan Women Silver Watch",
+    "price": 89.0,
+    "category": "Watches",
+    "image_path": "product_images/product_00003.jpg",
+    "colour": "Silver",
+    "gender": "Women",
+    "usage": "Casual"
+  },
+  {
+    "name": "Puma Men Grey T-shirt",
+    "price": 19.99,
+    "category": "Tshirts",
+    "image_path": "product_images/product_00005.jpg"
+  },
+  {
+    "name": "Fabindia Men Striped Green Shirt",
+    "price": 34.75,
+    "category": "Shirts",
+    "image_path": "product_images/product_00007.jpg",
+    "colour": "Green",
+    "gender": "Men",
+    "usage": "Ethnic"
+  },
+  {
+    "name": "Murcia Women Blue Handbag",
+    "price": 42.0,
+    "category": "Handbags",
+    "image_path": "product_images/product_00014.jpg",
+    "colour": "Blue",
+    "gender": "Women",
+    "usage": "Casual"
+  },
+  {
+    "name": "Skagen Men Black Watch",
+    "category": "Watches",
+    "image_path": "product_images/product_00010.jpg"
+  },
+  {
+    "name": "Puma Men Pack of 3 Socks",
+    "price": "12.99",
+    "category": "Socks",
+    "image_path": "product_images/product_00009.jpg"
+  },
+  {
+    "name": "Fossil Women Black Huarache Weave Belt",
+    "price": 0,
+    "category": "Belts",
+    "image_path": "product_images/product_00012.jpg"
+  },
+  {
+    "name": "Fila Men Cush Flex Black Slippers",
+    "price": 24.0,
+    "category": "Slippers",
+    "image_path": "product_images/product_00013.jpg"
+  },
+  "Ben 10 Boys Navy Blue Slippers, 15.00"
+]
