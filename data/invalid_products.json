@@ -1,0 +1,92 @@
+[
+  {
+    "price": 29.99,
+    "category": "Shirts",
+    "image_path": "product_images/product_00001.jpg",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "price": "29.99",
+    "category": "Shirts",
+    "image_path": "product_images/product_00001.jpg",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "price": -5,
+    "category": "Shirts",
+    "image_path": "product_images/product_00001.jpg",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "   ",
+    "price": 29.99,
+    "category": "Shirts",
+    "image_path": "product_images/product_00001.jpg",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "price": 29.99,
+    "category": "Shirts",
+    "image_path": "product_images/product_00001.jpg",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "price": 29.99,
+    "category": "Shirtz",
+    "image_path": "product_images/product_00001.jpg",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "price": 29.99,
+    "category": "Shirts",
+    "image_path": "product_images/nope.jpg",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "price": 29.99,
+    "category": "Shirts",
+    "image_path": ".env",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "price": 29.99,
+    "category": "Shirts",
+    "image_path": "product_images/a.png",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual"
+  },
+  {
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "price": 29.99,
+    "category": "Shirts",
+    "image_path": "product_images/product_00001.jpg",
+    "colour": "Navy Blue",
+    "gender": "Men",
+    "usage": "Casual",
+    "prise": 10
+  }
+]

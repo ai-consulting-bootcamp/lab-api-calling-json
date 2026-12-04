@@ -1,0 +1,266 @@
+{
+  "summary": {
+    "requests": 10,
+    "succeeded": 5,
+    "rejected_at_input": 5,
+    "rejected_at_output": 0,
+    "api_errors": 0,
+    "api_calls": 5,
+    "seconds": 15.2
+  },
+  "results": [
+    {
+      "request": 1,
+      "status": "ok",
+      "data": {
+        "listing": {
+          "title": "Stylish Peter England Blue Party Jeans for Men",
+          "description": "Elevate your casual wardrobe with the Peter England Men Party Blue Jeans, designed for style and comfort. These versatile denim jeans offer a deep blue hue that pairs effortlessly with any outfit, perfect for a casual outing or a night out with friends. The classic straight-leg fit ensures easy movement, while the high-quality cotton blend fabric promises durability and breathability. Subtle fading and whiskering add a trendy touch, making these jeans a must-have staple for every modern man. Whether you're dressing up or keeping it laid-back, these jeans deliver the perfect blend of style and functionality, ensuring you always look your best.",
+          "features": [
+            "Deep blue color for versatile styling",
+            "Classic straight-leg fit for comfort",
+            "High-quality cotton blend for durability",
+            "Subtle fading and whiskering for a trendy look",
+            "Suitable for casual outings and parties",
+            "Secure zip fly with button closure",
+            "Available in multiple sizes"
+          ],
+          "keywords": [
+            "Peter England jeans",
+            "blue jeans for men",
+            "casual party jeans",
+            "men's denim",
+            "stylish jeans",
+            "straight-leg jeans",
+            "men's blue denim",
+            "trendy men's jeans",
+            "comfortable jeans",
+            "high-quality denim"
+          ]
+        },
+        "warnings": [
+          "Description has 102 words, 150-200 were requested"
+        ],
+        "attempts": 1,
+        "tokens": 764
+      },
+      "errors": []
+    },
+    {
+      "request": 2,
+      "status": "ok",
+      "data": {
+        "listing": {
+          "title": "Elegant Titan Silver Women’s Casual Watch",
+          "description": "Elevate your everyday style with the Titan Women Silver Watch. Crafted with precision, this stunning timepiece boasts a sleek silver finish that effortlessly complements any outfit. The minimalist dial features bold, easy-to-read markers, making it both a functional and fashionable accessory. Its durable stainless steel strap offers a comfortable fit, ensuring it remains secure during your busy day. Ideal for both casual outings and office wear, this watch is a versatile addition to your collection. Whether you're treating yourself or gifting a loved one, the Titan Silver Women's Watch represents sophistication and elegance without breaking the bank.",
+          "features": [
+            "Sleek silver color for a modern look",
+            "Durable stainless steel strap for lasting comfort",
+            "Minimalist dial with bold markers",
+            "Perfect for casual and work settings",
+            "Lightweight design for everyday wear",
+            "Precision quartz movement",
+            "Secure clasp closure"
+          ],
+          "keywords": [
+            "Titan watch",
+            "women's silver watch",
+            "casual watch",
+            "stainless steel watch",
+            "elegant women's watch",
+            "silver wristwatch",
+            "women's accessories",
+            "minimalist watch",
+            "everyday watch",
+            "ladies' timepiece"
+          ]
+        },
+        "warnings": [
+          "Description has 97 words, 150-200 were requested"
+        ],
+        "attempts": 1,
+        "tokens": 747
+      },
+      "errors": []
+    },
+    {
+      "request": 3,
+      "status": "ok",
+      "data": {
+        "listing": {
+          "title": "Stylish Puma Grey Men's T-shirt - Comfortable Fit",
+          "description": "Elevate your casual wardrobe with the Puma Men Grey T-shirt, a perfect blend of style and comfort. Crafted from high-quality fabric, this t-shirt offers a soft touch and long-lasting wear. The classic grey hue is versatile and easy to pair with any outfit, making it an essential addition to your closet. Featuring a sleek design with a subtle Puma logo on the chest, this t-shirt stands out with understated elegance. Its tailored fit ensures a modern silhouette, keeping you looking sharp and feeling comfortable from day to night. Whether you're hitting the gym or heading out for a casual day with friends, this t-shirt is your go-to choice for a relaxed and stylish look.",
+          "features": [
+            "Soft and durable fabric",
+            "Classic grey color",
+            "Subtle Puma logo on the chest",
+            "Tailored fit for a modern silhouette",
+            "Versatile and easy to pair",
+            "Perfect for casual and active wear",
+            "Breathable material for all-day comfort"
+          ],
+          "keywords": [
+            "Puma",
+            "grey t-shirt",
+            "men's fashion",
+            "casual wear",
+            "comfortable fit",
+            "modern design",
+            "versatile top",
+            "breathable fabric",
+            "stylish t-shirt",
+            "high-quality fabric",
+            "logo t-shirt",
+            "essential wear",
+            "casual outfit"
+          ]
+        },
+        "warnings": [
+          "Description has 114 words, 150-200 were requested"
+        ],
+        "attempts": 1,
+        "tokens": 764
+      },
+      "errors": []
+    },
+    {
+      "request": 4,
+      "status": "ok",
+      "data": {
+        "listing": {
+          "title": "Fabindia Men's Ethnic Green Striped Shirt",
+          "description": "Elevate your ethnic wardrobe with the Fabindia Men's Striped Green Shirt. Perfect for blending tradition with modern style, this shirt features a sophisticated green hue with subtle stripes, capturing the essence of timeless elegance. Crafted from high-quality, breathable fabric, it ensures comfort for all-day wear. The classic collar and full sleeves refine the overall look, making it ideal for both casual outings and festive occasions. The shirt’s intricate detailing and impeccable craftsmanship showcase Fabindia’s commitment to quality and style. Pair it with traditional churidars or your favorite pair of jeans for a versatile look. Whether you’re attending a family gathering or a cultural event, this shirt promises to be a standout piece in your collection.",
+          "features": [
+            "Sophisticated green color with subtle stripes",
+            "High-quality, breathable material for comfort",
+            "Classic collar design for a refined look",
+            "Full sleeves suitable for various occasions",
+            "Perfect blend of traditional and modern style",
+            "Ideal for ethnic and casual events",
+            "Intricate detailing for added elegance"
+          ],
+          "keywords": [
+            "Fabindia",
+            "men's shirt",
+            "green striped shirt",
+            "ethnic wear",
+            "casual shirt",
+            "traditional wear",
+            "breathable fabric",
+            "full sleeves",
+            "classic design",
+            "elegant men's shirt"
+          ]
+        },
+        "warnings": [
+          "Description has 115 words, 150-200 were requested"
+        ],
+        "attempts": 1,
+        "tokens": 780
+      },
+      "errors": []
+    },
+    {
+      "request": 5,
+      "status": "ok",
+      "data": {
+        "listing": {
+          "title": "Stylish Murcia Women's Blue Handbag - Casual Elegance",
+          "description": "Elevate your everyday look with the Murcia Women Blue Handbag. Designed for the modern woman who appreciates both style and functionality, this handbag is the perfect accessory for casual outings. Crafted in a stunning shade of blue, it features a unique floral pattern that adds a touch of elegance and personality to your ensemble. The spacious interior accommodates all your essentials with ease, while the sturdy handles provide comfort for all-day carrying. With its eye-catching design and practical features, this handbag effortlessly complements any outfit, making it a versatile addition to your wardrobe. Ideal for day trips, shopping sprees, or casual meet-ups, the Murcia handbag is a must-have fashion statement.",
+          "features": [
+            "Elegant floral pattern on durable material",
+            "Spacious interior with multiple compartments",
+            "Stylish blue color for a versatile look",
+            "Comfortable, sturdy handles for easy carrying",
+            "Secure top closure to keep belongings safe",
+            "Lightweight design for everyday use",
+            "Perfect for casual outings and daily wear"
+          ],
+          "keywords": [
+            "women's handbag",
+            "blue handbag",
+            "casual handbag",
+            "floral pattern handbag",
+            "spacious handbag",
+            "Murcia handbag",
+            "fashion accessory",
+            "versatile handbag",
+            "stylish handbag",
+            "casual elegance",
+            "women's fashion",
+            "lightweight handbag",
+            "elegant handbag",
+            "sturdy handles handbag",
+            "secure closure handbag"
+          ]
+        },
+        "warnings": [
+          "Description has 110 words, 150-200 were requested"
+        ],
+        "attempts": 1,
+        "tokens": 791
+      },
+      "errors": []
+    },
+    {
+      "request": 6,
+      "status": "error",
+      "data": null,
+      "errors": [
+        {
+          "field": "price",
+          "type": "missing",
+          "message": "Field required"
+        }
+      ]
+    },
+    {
+      "request": 7,
+      "status": "error",
+      "data": null,
+      "errors": [
+        {
+          "field": "price",
+          "type": "float_type",
+          "message": "Input should be a valid number"
+        }
+      ]
+    },
+    {
+      "request": 8,
+      "status": "error",
+      "data": null,
+      "errors": [
+        {
+          "field": "price",
+          "type": "greater_than",
+          "message": "Input should be greater than 0"
+        }
+      ]
+    },
+    {
+      "request": 9,
+      "status": "error",
+      "data": null,
+      "errors": [
+        {
+          "field": "category",
+          "type": "value_error",
+          "message": "Value error, Unknown category: 'Slippers'"
+        }
+      ]
+    },
+    {
+      "request": 10,
+      "status": "error",
+      "data": null,
+      "errors": [
+        {
+          "field": "request",
+          "type": "model_type",
+          "message": "Input should be a valid dictionary or instance of ProductRequest"
+        }
+      ]
+    }
+  ]
+}
