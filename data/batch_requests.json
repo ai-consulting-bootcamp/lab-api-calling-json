@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "name": "Puma Men Black Running Shoes",
+    "category": "Footwear",
+    "article_type": "Sports Shoes",
+    "colour": "Black",
+    "price": 89.0
+  },
+  {
+    "id": 2,
+    "name": "Titan Women Silver Watch",
+    "category": "Accessories",
+    "article_type": "Watches",
+    "colour": "Silver",
+    "price": 149.5,
+    "additional_info": "Water resistant 50m"
+  },
+  {
+    "id": 3,
+    "name": "Nike Sports Bag",
+    "category": "Accessories",
+    "article_type": "Bags",
+    "colour": "Red",
+    "price": 0
+  },
+  {
+    "id": 4,
+    "name": "Lakme Lipstick",
+    "category": "Makeup",
+    "article_type": "Lipstick",
+    "colour": "Pink",
+    "price": 12.0
+  },
+  {
+    "id": 5,
+    "name": "Levis Men Blue Jeans",
+    "category": "Apparel",
+    "article_type": "Jeans",
+    "colour": "Blue",
+    "price": 59.99
+  }
+]
