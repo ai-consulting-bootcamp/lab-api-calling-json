@@ -1,0 +1,28 @@
+[
+    {
+        "name": "Wireless Bluetooth Headphones",
+        "price": 79.99,
+        "category": "Electronics",
+        "description": "Wireless headphones with noise cancellation",
+        "additional_info": "Available in black"
+    },
+    {
+        "name": "Smart Fitness Watch",
+        "price": 129.99,
+        "category": "Electronics",
+        "description": "Fitness watch with heart rate monitoring",
+        "additional_info": "Water resistant"
+    },
+    {
+        "name": "Cotton Summer Dress",
+        "price": -25,
+        "category": "Clothing",
+        "description": "Lightweight cotton dress for summer"
+    },
+    {
+        "name": "Leather Handbag",
+        "price": 89.99,
+        "category": "Accessories",
+        "description": "Elegant everyday leather handbag"
+    }
+]
