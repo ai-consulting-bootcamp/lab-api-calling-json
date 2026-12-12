@@ -1,0 +1,100 @@
+{
+    "successful_requests": [
+        {
+            "product": {
+                "name": "Wireless Bluetooth Headphones",
+                "price": 79.99,
+                "category": "Electronics",
+                "description": "Wireless headphones with noise cancellation",
+                "additional_info": "Available in black"
+            },
+            "listing": {
+                "title": "Wireless Bluetooth Headphones with Noise Cancellation",
+                "description": "Experience superior sound quality with our Wireless Bluetooth Headphones, designed for those who demand both comfort and performance. Priced at just $79.99, these sleek headphones offer advanced noise cancellation technology, allowing you to immerse yourself in your music without distractions from the outside world. Whether you’re commuting, working out, or simply enjoying some quiet time, these headphones ensure every note and beat is crystal clear. Their ergonomic design and lightweight construction provide a snug fit for extended wear, while the convenient Bluetooth connectivity offers seamless pairing with any device. Available in a classic black finish, these headphones are a perfect accessory for any lifestyle. Elevate your audio experience today!",
+                "features": [
+                    "Active Noise Cancellation Technology",
+                    "High-Fidelity Sound Quality",
+                    "Seamless Bluetooth Connectivity",
+                    "Lightweight and Comfortable Design",
+                    "Long Battery Life for Extended Use",
+                    "Stylish Black Finish",
+                    "Built-in Microphone for Hands-Free Calls"
+                ],
+                "keywords": "Wireless Headphones, Bluetooth Headphones, Noise Cancellation, Comfortable Earphones, Over-ear Headphones, High-Fidelity Sound, Electronics, Music Accessories, Hands-Free Calling, Sleek Design, Long Battery Life, Lightweight Headphones, Stylish Black Headphones, Premium Audio"
+            }
+        },
+        {
+            "product": {
+                "name": "Smart Fitness Watch",
+                "price": 129.99,
+                "category": "Electronics",
+                "description": "Fitness watch with heart rate monitoring",
+                "additional_info": "Water resistant"
+            },
+            "listing": {
+                "title": "Smart Fitness Watch - Heart Rate Monitor & Water Resistant",
+                "description": "Introducing the Smart Fitness Watch—your ultimate companion for a healthier lifestyle. Priced at just $129.99, this high-tech gadget not only tracks your heart rate in real-time but also adapts to your fitness level, ensuring you maximize your workouts. With its sleek and sporty design, this watch is perfect for both casual users and fitness enthusiasts alike. Enjoy peace of mind knowing it’s water-resistant, allowing you to take on any workout, rain or shine. Whether you’re running, swimming, or just going about your day, the Smart Fitness Watch keeps accurate data at your fingertips, empowering you to make informed decisions for your health. Stay connected with notifications for calls and messages, all while monitoring your activity levels effortlessly. Elevate your fitness journey today and invest in your health with the Smart Fitness Watch!",
+                "features": [
+                    "Real-time heart rate monitoring",
+                    "Water resistant for all weather conditions",
+                    "Sleek and modern design",
+                    "Activity tracking for multiple sports",
+                    "Notifications for calls and messages",
+                    "Long battery life for continued use",
+                    "User-friendly interface"
+                ],
+                "keywords": "smart fitness watch, heart rate monitor, water resistant watch, activity tracker, fitness tracker, smartwatch, electronic fitness device, sports watch, health monitor, workout companion, running watch, fitness technology, wearable tech"
+            }
+        },
+        {
+            "product": {
+                "name": "Leather Handbag",
+                "price": 89.99,
+                "category": "Accessories",
+                "description": "Elegant everyday leather handbag",
+                "additional_info": null
+            },
+            "listing": {
+                "title": "Elegant Everyday Leather Handbag - Chic & Durable",
+                "description": "Introducing our Elegant Everyday Leather Handbag, the perfect accessory for any occasion. Crafted from high-quality leather, this handbag combines functionality with style, making it an ideal choice for everyday use. Its sleek design ensures you look polished whether you're at the office, running errands, or dining out with friends. With ample space to hold your essentials, this handbag features a spacious main compartment, convenient interior pockets, and sturdy handles for easy carrying. The timeless elegance of the leather ensures that it pairs beautifully with any outfit, from casual to formal. Upgrade your accessory game and enjoy the perfect blend of style and practicality with our Leather Handbag. Perfect for gift-giving or treating yourself!",
+                "features": [
+                    "High-quality genuine leather construction",
+                    "Spacious main compartment for essentials",
+                    "Stylish design for any occasion",
+                    "Interior pockets for organized storage",
+                    "Durable handles for comfortable carrying",
+                    "Timeless elegance that complements any outfit",
+                    "Lightweight yet sturdy for everyday use"
+                ],
+                "keywords": "leather handbag, elegant handbag, everyday handbag, stylish accessories, high-quality leather purse, durable handbag, chic leather bag, women’s leather handbag, casual to formal bag, versatile handbag"
+            }
+        }
+    ],
+    "errors": [
+        {
+            "product": "Cotton Summer Dress",
+            "error": {
+                "type": "ValidationError",
+                "details": [
+                    {
+                        "type": "greater_than",
+                        "loc": [
+                            "price"
+                        ],
+                        "msg": "Input should be greater than 0",
+                        "input": -25,
+                        "ctx": {
+                            "gt": 0.0
+                        },
+                        "url": "https://errors.pydantic.dev/2.14/v/greater_than"
+                    }
+                ]
+            }
+        }
+    ],
+    "summary": {
+        "total_requests": 4,
+        "successful": 3,
+        "failed": 1
+    }
+}
