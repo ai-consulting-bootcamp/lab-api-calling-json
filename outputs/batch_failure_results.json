@@ -1,0 +1,64 @@
+{
+  "total": 4,
+  "successful": 1,
+  "failed": 3,
+  "results": [
+    {
+      "success": false,
+      "data": null,
+      "error_type": "processing_error",
+      "errors": [
+        {
+          "message": "The AI service request failed. Please try again later or contact support."
+        }
+      ],
+      "request_id": 1
+    },
+    {
+      "success": false,
+      "data": null,
+      "error_type": "input_validation",
+      "errors": [
+        {
+          "field": "price",
+          "message": "Input should be greater than 0"
+        }
+      ],
+      "request_id": 2
+    },
+    {
+      "success": true,
+      "data": {
+        "title": "Cotton Polo Shirt",
+        "description": "The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test. The Cotton Polo Shirt is presented here as a synthetic listing test.",
+        "features": [
+          "Test feature one",
+          "Test feature two",
+          "Test feature three",
+          "Test feature four",
+          "Test feature five"
+        ],
+        "keywords": "clothing, cotton, casual, fashion, style, shirt, everyday, outfit, basic, wear"
+      },
+      "error_type": null,
+      "errors": [],
+      "request_id": 3
+    },
+    {
+      "success": false,
+      "data": null,
+      "error_type": "input_validation",
+      "errors": [
+        {
+          "field": "price",
+          "message": "Input should be a valid number"
+        },
+        {
+          "field": "category",
+          "message": "Field required"
+        }
+      ],
+      "request_id": 4
+    }
+  ]
+}

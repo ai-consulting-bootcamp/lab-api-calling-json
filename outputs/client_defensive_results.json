@@ -1,0 +1,72 @@
+{
+  "missing_choices": {
+    "success": false,
+    "data": null,
+    "error_type": "processing_error",
+    "errors": [
+      {
+        "message": "Unable to generate a valid product listing. Please try again or contact support."
+      }
+    ]
+  },
+  "empty_choices": {
+    "success": false,
+    "data": null,
+    "error_type": "processing_error",
+    "errors": [
+      {
+        "message": "Unable to generate a valid product listing. Please try again or contact support."
+      }
+    ]
+  },
+  "missing_message": {
+    "success": false,
+    "data": null,
+    "error_type": "processing_error",
+    "errors": [
+      {
+        "message": "Unable to generate a valid product listing. Please try again or contact support."
+      }
+    ]
+  },
+  "invalid_content_type": {
+    "success": false,
+    "data": null,
+    "error_type": "processing_error",
+    "errors": [
+      {
+        "message": "Unable to generate a valid product listing. Please try again or contact support."
+      }
+    ]
+  },
+  "empty_content": {
+    "success": false,
+    "data": null,
+    "error_type": "processing_error",
+    "errors": [
+      {
+        "message": "Unable to generate a valid product listing. Please try again or contact support."
+      }
+    ]
+  },
+  "provider_error": {
+    "success": false,
+    "data": null,
+    "error_type": "processing_error",
+    "errors": [
+      {
+        "message": "The AI service request failed. Please try again later or contact support."
+      }
+    ]
+  },
+  "runtime_error": {
+    "success": false,
+    "data": null,
+    "error_type": "processing_error",
+    "errors": [
+      {
+        "message": "Unable to generate a valid product listing. Please try again or contact support."
+      }
+    ]
+  }
+}

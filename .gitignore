@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Local VS Code settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Testing cache
+.pytest_cache/
